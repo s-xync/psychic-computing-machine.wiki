@@ -1,4 +1,4 @@
-## Designing Table Schemas  
+## Designing Table Schema 
 #### we are going to design schema for the data provided in the excel sheet
 
 First of all, we have to find all the columns and their data types in excel sheet.
