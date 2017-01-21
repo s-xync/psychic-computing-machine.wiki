@@ -1,4 +1,4 @@
-## Designing Table Schema 
+## Designing Table Schema
 #### we are going to design schema for the data provided in the excel sheet
 
 First of all, we have to find all the columns and their data types in excel sheet.
@@ -41,3 +41,10 @@ Interconnect Family | VARCHAR(255) | YES | NO | NO
 Interconnect | VARCHAR(255) | YES | NO | NO
 Region | VARCHAR(255) | YES | NO | NO
 Continent | VARCHAR(255) | YES | NO | NO
+
+we are going to use mysqli in php for creating tables.
+(change these values for your own use)
+username = myuser
+password = mypassword
+sever = localhost
+dbname = pcm
