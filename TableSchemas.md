@@ -61,6 +61,7 @@ d --> DEFAULT
 i --> int  
 v --> varchar(255)  
 y --> year  
+r --> real  
 
 1. names --> id(i,pk,ai),name(v,nn,un)  
 name has to be unique and should not be null while id is the primary key as it should also be not null and unique and also it is needed quite often. name is what used when entry of data and id is what used during retrieval of data.
