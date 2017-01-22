@@ -42,9 +42,43 @@ Interconnect | VARCHAR(255) | YES | NO | NO
 Region | VARCHAR(255) | YES | NO | NO
 Continent | VARCHAR(255) | YES | NO | NO
 
-we are going to use mysqli in php for creating tables.
-(change these values for your own use)
-username = myuser
-password = mypassword
-sever = localhost
-dbname = pcm
+we are going to use mysqli in php for creating tables.  
+(change these values for your own use)  
+username = myuser  
+password = mypassword  
+sever = localhost  
+dbname = pcm  
+
+### Tables
+some short forms  
+
+pk --> PRIMARY KEY  
+fk --> FOREIGN KEY  
+ai --> AUTO_INCREMENT  
+nn --> NOT NULL  
+un --> UNIQUE  
+d --> DEFAULT
+i --> int  
+v --> varchar(255)  
+y --> year  
+
+1. names --> id(i,pk,ai),name(v,nn,un)  
+name has to be unique and should not be null while id is the primary key as it should also be not null and unique and also it is needed quite often. name is what used when entry of data and id is what used during retrieval of data.
+
+2. green_ranks --> id(i,nn,un,fk),green_rank(i>0,nn,un)  
+id has to be unique and should not be null and is a foreign key referencing id from names table while green_rank has to be unique and not null and should be greater than zero.
+
+3. ranks --> id(i,nn,un,fk),rank(i>0,nn,un)  
+id has to be unique and should not be null and is a foreign key referencing id from names table while rank has to be unique and not null and should be greater than zero.
+
+4. previous_ranks --> id(i,nn,un,fk),previous_rank(i>0)  
+id has to be unique and should not be null and is a foreign key referencing id from names table while previous_rank need not be unique and can be null and should be greater than zero.
+
+5. first_appearances --> id(i,nn,un,fk),first_appearance(i>0,nn)  
+id has to be unique and should not be null and is a foreign key referencing id from names table while first_appearance need not be unique and can not null and should be greater than zero.
+
+6. first_ranks --> id(i,nn,un,fk),first_rank(i>0,nn)  
+id has to be unique and should not be null and is a foreign key referencing id from names table while first_rank need not be unique and can not null and should be greater than zero.
+
+7. computer_names --> cid(i,pk,ai),cname(v,nn)  
+cname need not be unique and should not be null while cid is the primary key as it should also be not null and unique and also it is needed quite often. cname is what used when entry of data and cid is what used during retrieval of data.
