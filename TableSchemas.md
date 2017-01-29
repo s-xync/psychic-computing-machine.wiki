@@ -1,3 +1,4 @@
+[//]: <> (changing this whole file with just this comment committed)
 ## Designing Table Schema
 #### we are going to design schema for the data provided in the excel sheet
 
@@ -105,4 +106,4 @@ country_name need to be unique and should not be null while country_id is the pr
 14. countries --> id(i,fk,nn,un),country_id(i,fk,nn)  
 id is a foreign key from referencing id from names table where as country_id is also a foreign key referencing country_id from country_names table.
 
-15. 
+15.
