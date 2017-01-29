@@ -1,4 +1,4 @@
-[//]: <> (changing this whole file with just this comment committed)
+[comment]: <> (changing this whole file with just this comment commit.
 ## Designing Table Schema
 #### we are going to design schema for the data provided in the excel sheet
 
