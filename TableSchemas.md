@@ -65,9 +65,11 @@ fk --> FOREIGN KEY
 ### Tables
 
 1. machines  
-  *machines --> machine_id(i,ai,pk), machine_name(v,nn,un)    
-    This table is the basic table and is used for everything.  
+   * machines --> machine_id(i,ai,pk), machine_name(v,nn,un)  
+   This table is the basic table and is used for everything.  
 
-2. ranks --> machine_id(i,nn,un,fk), green_rank(i>0,nn,un), rank(i>0,nn,un), previous_rank(i>0), first_appearance(i>0,nn), first_rank(i>0,nn)  
+2. ranks  
+   * ranks --> machine_id(i,nn,un,fk), green_rank(i>0,nn,un), rank(i>0,nn,un), previous_rank(i>0), first_appearance(i>0,nn), first_rank(i>0,nn)  
+
 
 3.
