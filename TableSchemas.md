@@ -43,7 +43,7 @@ Region | VARCHAR(255) | NO | NO
 Continent | VARCHAR(255) | NO | NO
 
 we are going to use mysqli in php for creating tables.  
-(change these values for your own use)  
+(change these values for your own use) (create_tables.php) 
 username = myuser  
 password = mypassword  
 sever = localhost  
