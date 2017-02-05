@@ -1,3 +1,4 @@
+<!-- SaiKumar Immadi-->
 First of all open ***create_tables.php*** and change these values.  
 User without root priveleges would be suggested.  
 *username* = myuser  
