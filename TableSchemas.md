@@ -58,7 +58,7 @@ r --> real
 ai --> AUTO_INCREMENT  
 nn --> NOT NULL  
 un --> UNIQUE  
-d --> DEFAULT
+d --> DEFAULT  
 pk --> PRIMARY KEY  
 fk --> FOREIGN KEY  
 
