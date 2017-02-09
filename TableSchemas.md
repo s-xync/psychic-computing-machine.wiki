@@ -65,30 +65,24 @@ fk --> FOREIGN KEY
 
 ### Tables
 
-1. machines  
-   This table is the basic table and is used for everything.  
-   All the tables are connected using machine_id and green_rank is unique for every machine.
-
-   * machines --> machine_id (i, ai, pk), green_rank (i, nn, un)  
-
-2. ranks  
+1. ranks  
    This table contains all types of ranks and their appearances except green_rank which is present in the machine table.
 
-   * ranks --> machine_id (i, nn, un, fk), rank (i>0, nn, un), previous_rank (i>0), first_appearance (i>0, nn), first_rank (i>0, nn)  
+   * ranks --> green_rank (i, ai, pk), rank (i>0, nn, un), previous_rank (i>0), first_appearance (i>0, nn), first_rank (i>0, nn)  
 
-3. details  
+2. details  
    This tables contains all details of the all computers.  
    machine is the name of the machine and it can be null.
 
-   * details --> machine_id (i, nn, un, fk), machine (v), computer (v, nn), site (v, nn), manufacturer (v, nn), country (v, nn), region (v, nn), continent (v, nn), year (y, nn), segment (v, nn), power_source (v, nn)  
+   * details --> green_rank (i, nn, un, fk), machine (v), computer (v, nn), site (v, nn), manufacturer (v, nn), country (v, nn), region (v, nn), continent (v, nn), year (y, nn), segment (v, nn), power_source (v, nn)  
 
-4. numbers  
+3. numbers  
    This table contains all the numerical information of all the computers.  
 
-   * numbers --> machine_id (i, nn, un, fk), total_cores (i>0, nn), accelerator_cores (i>=0, nn), rmax (r>0, nn), rpeak (r>0, nn), nmax (r>=0, nn), nhalf (r>=0, nn), power (r>0, nn), mflops_per_watt (r>0, nn)  
+   * numbers --> green_rank (i, nn, un, fk), total_cores (i>0, nn), accelerator_cores (i>=0, nn), rmax (r>0, nn), rpeak (r>0, nn), nmax (r>=0, nn), nhalf (r>=0, nn), power (r>0, nn), mflops_per_watt (r>0, nn)  
 
-5. geeky_details  
+4. geeky_details  
    This table contains all geeky details of the computer that many does not want to know.  
    accelerator is the name of the accelerator and it can be null if an accelerator is not present in the machine.  
 
-   * geeky_details --> machine_id (i, nn, un, fk), architecture (v, nn), processor (v, nn), processor_technology (v, nn), processor_speed (i>0, nn), operating_system (v, nn), operating_system_family (v, nn), accelerator (v), cores_per_socket (i>0, nn), processor_generation (v, nn), system_model (v, nn), system_family (v, nn), interconnect (v, nn), interconnect_family_id (v, nn)
+   * geeky_details --> green_rank (i, nn, un, fk), architecture (v, nn), processor (v, nn), processor_technology (v, nn), processor_speed (i>0, nn), operating_system (v, nn), operating_system_family (v, nn), accelerator (v), cores_per_socket (i>0, nn), processor_generation (v, nn), system_model (v, nn), system_family (v, nn), interconnect (v, nn), interconnect_family_id (v, nn)
