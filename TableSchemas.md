@@ -74,7 +74,8 @@ fk --> FOREIGN KEY
    This tables contains all details of the all computers.  
    machine is the name of the machine and it can be null.
 
-   * details --> green_rank (i, nn, un, fk), machine (v), computer (v, nn), site (v, nn), manufacturer (v, nn), country (v, nn), region (v, nn), continent (v, nn), year (y, nn), segment (v, nn), power_source (v, nn)  
+   * locations --> location_id (i, ai, pk), country (v, nn, un), region (v, nn), continent (v, nn)  
+   * details --> green_rank (i, nn, un, fk), machine (v), computer (v, nn), site (v, nn), manufacturer (v, nn), location_id (i, nn, fk), year (y, nn), segment (v, nn), power_source (v, nn)  
 
 3. numbers  
    This table contains all the numerical information of all the computers.  
