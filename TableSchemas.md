@@ -127,3 +127,12 @@ Some short forms that we are going to use..
      * system_family - v, nn  
      * interconnect - v, nn  
      * interconnect_family_id - v, nn  
+
+### Description
+The main idea is that whenever there is an insertion into the database, first it is entered into *'ranks'* table where *'green_rank'* is auto generated for that particular row using auto increment on the *'green_rank'* column. That generated *'green_rank'* is used in other tables as a connection and referenced using foreign key to *'ranks'* table. There are a total of **34** attributes per machine.  
+
+### Users
+There are two types of users to this database.  
+1. Admin  
+2. End User  
+**Admin** can insert data into database while **End User** can only see the results using his queries but not edit the database. Database access is strictly restricted to *Admin* using *username* and *password*. There is only **one** *Admin* that can modify the database.  
