@@ -3,7 +3,7 @@
   [Process of Designing Tables](https://github.com/s-xync/psychic-computing-machine/wiki/TableSchemas)
 
 - [x] Phase II – in this phase you will design the screens for data entry; You will also design formats for bulk loading of data (say CSV format data / excel format data to be uploaded at once).  
-  [Process of Data Entry](DataEntry.md)
+  [Process of Data Entry](https://github.com/s-xync/psychic-computing-machine/wiki/DataEntry)
 
 - [ ] Phase III – in this phase you will design the screens for queries to your database. You will also write all the SQL queries that are required.
 
