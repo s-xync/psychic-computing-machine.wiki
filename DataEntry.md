@@ -1,10 +1,10 @@
 <!-- SaiKumar Immadi -->
 ## Entering Data into Database  
 #### Entering Data into Database can be of two types
-** 1. Bulk load many rows from excel sheet **  
-      The code for this is in the form `import_csv` in [Data Entry](../data_entry.php). This form is attached to the submit button with name `submitb`. Once the submit button is pressed, post request is sent and the php executes and inserts the rows of data into the database.  
-** 2. Enter single row **  
-      The code for this is in the form `row_entry` in [Data Entry](../data_entry.php). This form is attached to the submit button with name `submitr`. Once the submit button is pressed, post request is sent and the php executes and inserts the record data into the database.  
+**1. Bulk load many rows from excel sheet**  
+      The code for this is in the form `import_csv` in [Data Entry](https://github.com/s-xync/psychic-computing-machine/blob/master/data_entry.php). This form is attached to the submit button with name `submitb`. Once the submit button is pressed, post request is sent and the php executes and inserts the rows of data into the database.  
+**2. Enter single row**  
+      The code for this is in the form `row_entry` in [Data Entry](https://github.com/s-xync/psychic-computing-machine/blob/master/data_entry.php). This form is attached to the submit button with name `submitr`. Once the submit button is pressed, post request is sent and the php executes and inserts the record data into the database.  
 
 This file can be accessed from browser using `hostname/data_entry.php` if the file is placed in root directory of the server.
 
