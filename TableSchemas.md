@@ -140,4 +140,5 @@ There are two types of users to this database.
 ### Queries
 Some queries on these tables are.  
 1. `SELECT D.computer FROM details D,ranks R WHERE R.rank='<input>' AND D.green_rank=R.green_rank;`  
-2. `SELECT R.rank FROM details D,ranks R,geeky_details G WHERE D.computer='<input>' AND R.first_rank='<input>' AND AND G.processor='<input>' AND D.green_rank=R.green_rank AND R.green_rank=G.green_rank;`  
+
+2. `SELECT R.rank FROM details D,ranks R,geeky_details G WHERE D.computer='<input>' AND R.first_rank='<input>' AND G.processor='<input>' AND D.green_rank=R.green_rank AND R.green_rank=G.green_rank;`  
