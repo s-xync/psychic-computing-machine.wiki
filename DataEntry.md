@@ -8,7 +8,7 @@
 
 ##### Forms  
 1. `import_csv`  
-   This form asks admin for a csv file which is **properly formatted** and every **single quote escaped** and also **without the first row**. For example the well formatted csv file for this database is [green500list.csv](https://raw.githubusercontent.com/wiki/s-xync/psychic-computing-machine/green500list.csv).  
+   This form asks admin for a csv file which is **properly formatted** and every **single quote escaped** and also **without the first row**. For example the well formatted csv file for this database is [green500list.csv](https://raw.githubusercontent.com/wiki/s-xync/psychic-computing-machine/green500list.csv). This [green500list.csv](https://raw.githubusercontent.com/wiki/s-xync/psychic-computing-machine/green500list.csv) can be viewed in excel format [here](https://github.com/s-xync/psychic-computing-machine/blob/master/green500list.csv).  
 2. `row_entry`  
    This form asks admin for entering the data row wise without bulk loading. All **35 column values** are asked in this form.  
 Both these forms are asked in same file [Data Entry](https://github.com/s-xync/psychic-computing-machine/blob/master/data_entry.php) and the page can be accessed from browser using `hostname/data_entry.php` if the file is placed in root directory of the server.  
