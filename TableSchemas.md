@@ -140,5 +140,7 @@ There are two types of users to this database.
 ### Queries
 Some queries on these tables are.  
 * `SELECT D.computer FROM details D,ranks R WHERE R.rank='<input>' AND D.green_rank=R.green_rank;`  
+
 * `SELECT R.rank FROM details D,ranks R,geeky_details G WHERE D.computer='<input>' AND R.first_rank='<input>' AND G.processor='<input>' AND D.green_rank=R.green_rank AND R.green_rank=G.green_rank;`  
+
 * `SELECT R.rank,D.computer,G.processor,L.country,N.accelerator_cores FROM details D,ranks R,geeky_details G,numbers N,locations L WHERE N.total_cores='<input>' AND D.green_rank=R.green_rank AND R.green_rank=G.green_rank AND G.green_rank=N.green_rank AND L.location_id=D.location_id`  
