@@ -4,7 +4,7 @@
 Here you can find how to use the code in the repository for your own purposes.
 You can use the code, modify the code, customise the code for your own needs and interests without any problem.
 #### WorkFlow
-The WorkFlow for this database can be found [here in JPEG format](https://drive.google.com/open?id=0Bycpehye6zfPSko0dTJFUTNvMU0)    
+The WorkFlow for this database can be found [here in JPEG format]https://raw.githubusercontent.com/wiki/s-xync/psychic-computing-machine/TheGreen500Workflow.jpg)    
 <!--[here in HTML form](https://drive.google.com/open?id=0Bycpehye6zfPU1NFZVlhZ1EwQzQ)-->  
 
 ### Table of contents
