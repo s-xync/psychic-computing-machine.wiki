@@ -46,7 +46,7 @@ Continent | VARCHAR(255) | NO | NO
 we are going to use mysqli in php for creating tables.  
 
 *(change these values for your own use)*  
-*(create_tables.php)*  
+*([create_tables.php](https://github.com/s-xync/psychic-computing-machine/blob/master/create_tables.php))*  
 1. username = myuser  
 2. password = mypassword  
 3. sever = localhost  
