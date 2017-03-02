@@ -138,4 +138,4 @@ There are two types of users to this database.
 **Admin** can insert data into database while **End User** can only see the results using his queries but not edit the database. Database access is strictly restricted to *Admin* using *username* and *password*. There is only **one** *Admin* that can modify the database.  
 
 ## WorkFlow
-![Green 500 WorkFlow](https://drive.google.com/open?id=0Bycpehye6zfPSko0dTJFUTNvMU0)
+The WorkFlow for this database can be found [here in HTML form](https://drive.google.com/open?id=0Bycpehye6zfPU1NFZVlhZ1EwQzQ) and [here in JPEG form](https://drive.google.com/open?id=0Bycpehye6zfPSko0dTJFUTNvMU0)    
