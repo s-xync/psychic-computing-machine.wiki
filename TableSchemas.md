@@ -1,5 +1,6 @@
 <!-- SaiKumar Immadi -->
 ## Designing Table Schema
+---
 #### we are going to design schema for the data provided in the excel sheet
 
 First of all, we have to find all the columns and their data types in excel sheet.
@@ -136,3 +137,8 @@ There are two types of users to this database.
 1. Admin  
 2. End User  
 **Admin** can insert data into database while **End User** can only see the results using his queries but not edit the database. Database access is strictly restricted to *Admin* using *username* and *password*. There is only **one** *Admin* that can modify the database.  
+
+### Queries
+Some queries on these tables are.  
+1. `SELECT D.computer FROM details D,ranks R WHERE R.rank='<input>' AND D.green_rank=R.green_rank;`  
+2. `SELECT R.rank FROM details D,ranks R,geeky_details G WHERE D.computer='<input>' AND R.first_rank='<input>' AND AND G.processor='<input>' AND D.green_rank=R.green_rank AND R.green_rank=G.green_rank;`  
