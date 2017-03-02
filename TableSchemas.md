@@ -136,7 +136,3 @@ There are two types of users to this database.
 1. Admin  
 2. End User  
 **Admin** can insert data into database while **End User** can only see the results using his queries but not edit the database. Database access is strictly restricted to *Admin* using *username* and *password*. There is only **one** *Admin* that can modify the database.  
-
-## WorkFlow
-The WorkFlow for this database can be found [here in JPEG format](https://drive.google.com/open?id=0Bycpehye6zfPSko0dTJFUTNvMU0)    
-<!--[here in HTML form](https://drive.google.com/open?id=0Bycpehye6zfPU1NFZVlhZ1EwQzQ)-->  
