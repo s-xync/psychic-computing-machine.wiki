@@ -14,7 +14,7 @@
 Both these forms are asked in same file [Data Entry](https://github.com/s-xync/psychic-computing-machine/blob/master/data_entry.php) and the page can be accessed from browser using `hostname/data_entry.php` if the file is placed in root directory of the server.  
 
 *(change these values for your own use)*  
-*(data_entry.php)*  
+*([data_entry.php](https://github.com/s-xync/psychic-computing-machine/blob/master/data_entry.php))*  
 1. username = myuser  
 2. password = mypassword  
 3. sever = localhost  
