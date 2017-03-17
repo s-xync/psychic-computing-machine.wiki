@@ -19,4 +19,5 @@ Now open the browser and in the address bar, type `localhost/pcm/userauth.php` a
 For *bulk loading*, the **CSV**(**C**omma **S**eperated **V**alues) file needs to be well formatted like  
 * removing the first row with the column names  
 * escaping the commas in the data  
+
 For example the well formatted csv file for this database is [green500list.csv](https://raw.githubusercontent.com/wiki/s-xync/psychic-computing-machine/green500list.csv). This [green500list.csv](https://raw.githubusercontent.com/wiki/s-xync/psychic-computing-machine/green500list.csv) can be viewed in excel format [here](https://github.com/s-xync/psychic-computing-machine/blob/master/green500list.csv).  
