@@ -10,5 +10,9 @@ Then open your terminal and navigate to the directory where the *create_tables.p
 
 `php create_tables.php`  
 
-If no errors occur, you are offcially good to go.  
-If you are using this file to test, uncomment the drop database part as it would also drop the database whenever you run the *create_tables.php* file which will be helpful.
+If no errors occur, you are officially good to go.  
+If you are using this file to **test**, uncomment the drop database part as it would drop the database whenever you run the `create_tables.php` file which will be helpful.  
+Running the above command creates *six tables* of which one is *'users'* table. This *'users'* table is automatically filled with one row that is *'admin'*.  
+
+Now put the files to be served in server's home folder. If it is a personal computer, the home folder of Apache Server would be `/var/www/html/`. So we create another folder in there named `pcm` and then put the files in the folder.  
+Now open the browser and in the address bar, type `localhost/pcm/userauth.php` after successful login, you will be redirected to `localhost/pcm/data_entry.php` where the data can be entered using the *bulk loading* or *row entry*.  
