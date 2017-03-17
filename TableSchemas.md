@@ -128,6 +128,13 @@ Some short forms that we are going to use..
      * interconnect - v, nn  
      * interconnect_family_id - v, nn  
 
+6. **users**  
+   *'users'* table contain all types of users if any. *'admin'* is the main type of user and *'admin'* is done by default during the creation of table itself. And the *'password'* is not stored as raw password but as the hashed password. We are using the **PASSWORD_BCRYPT** algorithm for hashing the password which creates a *60 character string* and we are storing it under column name of *'hash_password'* in the *'users'* table.  
+
+   * users --> username, hash_password
+     * username - v,nn,un
+     * hash_password - v,nn
+
 ### Description
 The main idea is that whenever there is an insertion into the database, first it is entered into *'ranks'* table where *'green_rank'* is auto generated for that particular row using auto increment on the *'green_rank'* column. That generated *'green_rank'* is used in other tables as a connection and referenced using foreign key to *'ranks'* table. There are a total of **34** attributes per machine.  
 
