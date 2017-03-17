@@ -4,8 +4,8 @@
 
 First of all, we have to find all the columns and their data types in excel sheet.
 
-Column Name | Data Type | can be NULL | Unique
------------ | --------- | ----------- | ---- | ------
+Column Name | Data Type | can be NULL | Unique  
+----------- | --------- | ----------- | ------   
 Green500 Rank | INTEGER > 0 | NO | YES
 Rank | INTEGER > 0 | NO | YES
 Previous Rank | INTEGER > 0 | YES | NO
