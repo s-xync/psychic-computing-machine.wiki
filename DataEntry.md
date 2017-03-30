@@ -21,3 +21,7 @@ Both these forms are asked in same file [Data Entry](https://github.com/s-xync/p
 2. password = mypassword  
 3. sever = localhost  
 4. dbname = pcm  
+
+######IMPORATANT POINTS  
+Before converting the xlsx file to csv, check for double quotes(") and change those to something else.  
+After converting the xlsx file to csv, check for single quotes(') and escape them(\').  
